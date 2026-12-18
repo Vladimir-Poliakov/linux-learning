@@ -48,10 +48,8 @@ linux-learning/
 ├── src/
 ├── systemd-practice/
 ├── terraform-docker/
-├── test_restore/
 ├── transfer-tool/
 │
-├── app.py
 ├── backup.sh
 ├── networking-practice.md
 ├── software-management.md
